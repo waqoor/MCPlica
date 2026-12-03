@@ -91,7 +91,7 @@ services:
   redis:
     logging: *bounded-logging
     restart: unless-stopped
-    image: redis:8.2-alpine@sha256:30abb90e62f14b737010746def3ba99cc79fe19dcdb3d37b41f21fc62e7da19d
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
       - redis-data:/data
