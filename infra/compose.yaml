@@ -478,7 +478,7 @@ services:
   traefik:
     logging: *bounded-logging
     restart: unless-stopped
-    image: traefik:v3.7.13@sha256:f86a2cab1b5c649070c49f883c743dd32d8485a56e3368c5f93b9e91f1e91259
+    image: traefik:v3.8.0@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17
     command: ["--configFile=/etc/traefik/traefik.yml"]
     ports:
       - "${EDGE_PORT:-80}:80"
